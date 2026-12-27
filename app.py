@@ -1,4 +1,5 @@
 import streamlit as st
+from styles.load_style import load_global_style
 
 st.set_page_config(
     page_title="Ekonomi Jawa",
@@ -7,6 +8,7 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
+load_global_style()
 # ==================================================
 # CSS - ARCTIC REFLECTION
 # ==================================================
@@ -76,32 +78,6 @@ div[data-testid="stHorizontalBlock"] {
 hr {
     margin: 1.3rem 0;
     border-color: #DCE7E8;
-}
-
-/* ================================================
-   SIDEBAR
-================================================ */
-
-section[data-testid="stSidebar"] {
-    background-color: #243C4C;
-}
-
-section[data-testid="stSidebar"] * {
-    color: #F4FCFB;
-}
-
-section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p {
-    color: #D4E0E4;
-}
-
-/* Navigasi sidebar */
-section[data-testid="stSidebar"] a {
-    color: #F4FCFB !important;
-}
-
-section[data-testid="stSidebar"] a:hover {
-    background-color: #36566A;
-    border-radius: 8px;
 }
 
 /* ================================================
@@ -554,7 +530,7 @@ for col, (judul, deskripsi, label, halaman) in zip(cols, navigasi):
             use_container_width=True
         ):
             st.switch_page(halaman)
-            
+
 # ==================================================
 # FOOTER
 # ==================================================

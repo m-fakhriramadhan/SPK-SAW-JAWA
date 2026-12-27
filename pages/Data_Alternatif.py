@@ -1,11 +1,13 @@
 import streamlit as st
 import pandas as pd
+from styles.load_style import load_global_style
 
 st.set_page_config(
     page_title="Data Alternatif",
     page_icon="📁",
     layout="wide"
 )
+load_global_style()
 
 # ==================================================
 # CSS - ARCTIC REFLECTION

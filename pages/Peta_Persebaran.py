@@ -2,13 +2,14 @@ import streamlit as st
 import pandas as pd
 import json
 import plotly.express as px
+from styles.load_style import load_global_style
 
 st.set_page_config(
     page_title="Peta Persebaran SAW",
     page_icon="🗺️",
     layout="wide"
 )
-
+load_global_style()
 # ==================================================
 # CSS - ARCTIC REFLECTION
 # ==================================================

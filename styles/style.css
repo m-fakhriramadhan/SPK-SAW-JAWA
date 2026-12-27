@@ -1,0 +1,42 @@
+
+/* =========================================
+   GLOBAL SIDEBAR - ARCTIC REFLECTION
+========================================= */
+
+section[data-testid="stSidebar"] {
+    background-color: #243C4C !important;
+    border-right: 1px solid #36566A;
+}
+
+/* Semua teks sidebar */
+section[data-testid="stSidebar"] * {
+    color: #F4FCFB;
+}
+
+/* Teks deskripsi */
+section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p {
+    color: #D4E0E4 !important;
+}
+
+/* Navigasi halaman */
+section[data-testid="stSidebar"] a {
+    color: #F4FCFB !important;
+    border-radius: 8px;
+}
+
+/* Hover navigasi */
+section[data-testid="stSidebar"] a:hover {
+    background-color: #36566A !important;
+}
+
+/* Halaman aktif */
+section[data-testid="stSidebar"] a[aria-current="page"] {
+    background-color: #5289AD !important;
+    color: #FFFFFF !important;
+}
+
+/* Ikon sidebar */
+section[data-testid="stSidebar"] svg {
+    color: #F4FCFB !important;
+    fill: none;
+}

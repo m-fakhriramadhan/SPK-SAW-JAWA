@@ -1,12 +1,14 @@
 import streamlit as st
 import pandas as pd
 import plotly.express as px
+from styles.load_style import load_global_style
 
 st.set_page_config(
     page_title="Analisis Hasil SAW",
     page_icon="📑",
     layout="wide"
 )
+load_global_style()
 
 # ==================================================
 # CSS - ARCTIC REFLECTION
